@@ -1,0 +1,67 @@
+.container {
+    background-color: #0f0f0f; /* Define o fundo da página */
+    width: 100%; /* Faz o container ocupar 100% da largura da tela */
+    height: calc(100vh - 76px); /* Faz o container ocupar 100% da altura da tela */
+    display: flex; /* Ativa o Flexbox para organizar os elementos filhos */
+    justify-content: center; /* Centraliza os elementos filhos no eixo horizontal */
+    align-items: center; /* Centraliza os elementos filhos no eixo vertical */
+    flex-direction: column; /* Organiza os elementos filhos em coluna */
+}
+
+.LogoContent {
+    display: flex; /* Ativa o Flexbox dentro desse bloco */
+    flex-direction: column; /* Os itens internos ficam organizados em coluna */
+    align-items: center; /* Centraliza os itens horizontalmente */
+    justify-content: center; /* Centraliza os itens verticalmente */
+}
+
+.hero {
+    max-width: 480px; /* Limita a largura máxima da imagem (ou elemento) para não estourar o layout */
+    object-fit: contain; /* Mantém a proporção da imagem dentro do espaço disponível */
+    width: auto; /* Ajusta a largura automaticamente de acordo com a proporção */
+    height: auto; /* Ajusta a altura automaticamente de acordo com a proporção */
+}
+
+.title {
+    color: #FFF; /* Define a cor do texto */
+    text-align: center; /* Centraliza o texto */
+    margin: 28px; /* Aplica espaçamento externo de 28px */
+    line-height: 150%; /* Ajusta a altura da linha para 150% do tamanho da fonte */
+}
+
+.infoContent{
+    display: flex;
+    align-items:center;
+    justify-content: space-around;
+}
+
+.box {
+    background-color: #fafafa;
+    padding: 14px 44px;
+    border-radius: 4px;
+    transition: transform 0.4s;
+}
+
+.box:hover{
+    transform: scale(1.08);
+}
+
+@media screen and (max-width: 580px) {
+    .hero{
+        max-width: 80%;
+    }
+
+    .title{
+        font-size: 24px;
+    }
+
+    .infoContent{
+        flex-direction: column;
+    }
+
+    .box{
+        width: 80%;
+        margin-bottom: 14px;
+        text-align: center;
+    }
+}
